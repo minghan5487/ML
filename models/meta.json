@@ -1,15 +1,15 @@
 {
-  "model": "gradient_boosting",
-  "auc": 0.5541,
-  "accuracy": 0.556,
+  "model": "random_forest",
+  "auc": 0.5534,
+  "accuracy": 0.5626,
   "baseline": 0.5672,
-  "auc_technical_only": 0.5142,
-  "auc_no_market": 0.5338,
-  "top_quintile_return": 0.0337,
+  "auc_technical_only": 0.5192,
+  "auc_no_market": 0.5485,
+  "top_quintile_return": 0.0298,
   "avg_return": 0.0227,
-  "trained_at": "2026-12-02 15:42",
+  "trained_at": "2026-12-03 20:29",
   "horizon": 20,
-  "train_label_end": "2026-11-04",
-  "data_end": "2026-12-02",
-  "samples": 166674
+  "train_label_end": "2026-11-05",
+  "data_end": "2026-12-03",
+  "samples": 166724
 }
